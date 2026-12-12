@@ -1,74 +1,86 @@
-# Computer Network Connectivity Analyzer
+# Parking Management System
 
-## Project Information
-
-- **Project ID:** 25EACCA109
-- **Student Name:** Tanu Swami
-- **Project Title:** Computer Network Connectivity Analyzer
-- **Programming Language:** C Language
+**Project By:** Tanu Swami  
+**Language:** C++  
+**Subject:** Object-Oriented Programming (OOPS)
 
 ## 1. Introduction
 
-The Computer Network Connectivity Analyzer is a C-based project that analyzes connections between computers in a network using Graph Data Structures. It helps determine how different computers are connected and how data can travel between them.
+The Parking Management System is a simple C++ project developed using Object-Oriented Programming concepts. It helps manage vehicle entry, vehicle exit, parking slots, parking fees, and daily collection.
 
-## 2. Objectives
+The system automatically allocates a free parking slot to vehicles and generates a parking ticket.
 
-- To represent a computer network using a graph.
-- To understand network connections using an adjacency matrix.
-- To check network connectivity using BFS and DFS algorithms.
-- To identify connected computers in a network.
+## 2. Features
 
-## 3. Technologies Used
+- Vehicle Entry
+- Automatic Parking Slot Allocation
+- Vehicle Exit
+- Ticket Generation
+- Parking Fee Calculation
+- Free Slot Management
+- Occupancy Report
+- Daily Collection Record
+- File Handling
 
-- Programming Language: C
-- Data Structure: Graph
-- Graph Representation: Adjacency Matrix
-- Algorithms: BFS (Breadth First Search), DFS (Depth First Search)
+## 3. OOPS Concepts Used
 
-## 4. Features
+1. **Class and Object:** Used to create Slot, Ticket, and ParkingLot classes.
+2. **Encapsulation:** Data members are kept private and accessed using public functions.
+3. **Constructor:** Used to initialize objects.
+4. **Destructor:** Used to release dynamically allocated memory.
+5. **Static Data Member:** Used to maintain the total number of free slots.
+6. **Static Function:** Used to calculate occupancy percentage.
+7. **Constant Data Member:** Hourly parking rate is declared constant.
+8. **File Handling:** Used to save daily collection in a text file.
 
-1. Add and represent network connections.
-2. Display the adjacency matrix.
-3. Perform Breadth First Search (BFS).
-4. Perform Depth First Search (DFS).
-5. Analyze connectivity between computers.
+## 4. Technologies Used
 
-## 5. Concepts Used
+- Programming Language: C++
+- Concepts: Object-Oriented Programming
+- Header Files: iostream, fstream, ctime, iomanip, string
 
-### Graph
-A graph is a data structure consisting of vertices and edges. Here, computers are represented as vertices and network connections as edges.
+## 5. How to Run the Project
 
-### Adjacency Matrix
-A two-dimensional matrix used to represent connections between computers.
+1. Install a C++ compiler such as GCC or MinGW.
+2. Open the project in VS Code or any C++ IDE.
+3. Save the source code as `main.cpp`.
+4. Compile and run the program.
 
-### BFS
-Breadth First Search visits graph vertices level by level.
+**Compile Command:**
+```bash
+g++ main.cpp -o parking
+```
 
-### DFS
-Depth First Search explores a path as far as possible before backtracking.
+**Run Command:**
+```bash
+./parking
+```
 
-## 6. Working of the Project
+For Windows:
+```bash
+parking.exe
+```
 
-1. The user enters the number of computers.
-2. Network connections are represented using an adjacency matrix.
-3. The program displays the network structure.
-4. BFS is performed to explore connected computers.
-5. DFS is performed to explore the network.
-6. The program displays the connectivity results.
+## 6. Main Menu
 
-## 7. Applications
+1. Vehicle Entry
+2. Vehicle Exit
+3. Occupancy Report
+4. Save Collection
+0. Exit
 
-- Computer network analysis.
-- Network connectivity checking.
-- Understanding communication paths.
-- Learning graph traversal algorithms.
+## 7. Output
+
+The program displays:
+- Allocated parking slot number.
+- Generated ticket ID.
+- Vehicle number.
+- Parking fee during exit.
+- Available parking slots.
+- Parking occupancy percentage.
 
 ## 8. Conclusion
 
-The Computer Network Connectivity Analyzer demonstrates how graph data structures and traversal algorithms can be used to analyze computer networks. This project improves understanding of Graphs, Adjacency Matrices, BFS, and DFS using the C programming language.
+This project demonstrates the practical implementation of OOPS concepts in C++. It provides a simple way to manage parking slots, vehicle records, tickets, and parking fees. It also helps beginners understand how classes, objects, constructors, destructors, static members, and file handling work in C++.
 
-## 9. Author
-
-**Name:** Tanu Swami  
-**Project ID:** 25EACCA109  
-**Language:** C
+**Developed By: Tanu Swami**
