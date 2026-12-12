@@ -1,0 +1,74 @@
+# Computer Network Connectivity Analyzer
+
+## Project Information
+
+- **Project ID:** 25EACCA109
+- **Student Name:** Tanu Swami
+- **Project Title:** Computer Network Connectivity Analyzer
+- **Programming Language:** C Language
+
+## 1. Introduction
+
+The Computer Network Connectivity Analyzer is a C-based project that analyzes connections between computers in a network using Graph Data Structures. It helps determine how different computers are connected and how data can travel between them.
+
+## 2. Objectives
+
+- To represent a computer network using a graph.
+- To understand network connections using an adjacency matrix.
+- To check network connectivity using BFS and DFS algorithms.
+- To identify connected computers in a network.
+
+## 3. Technologies Used
+
+- Programming Language: C
+- Data Structure: Graph
+- Graph Representation: Adjacency Matrix
+- Algorithms: BFS (Breadth First Search), DFS (Depth First Search)
+
+## 4. Features
+
+1. Add and represent network connections.
+2. Display the adjacency matrix.
+3. Perform Breadth First Search (BFS).
+4. Perform Depth First Search (DFS).
+5. Analyze connectivity between computers.
+
+## 5. Concepts Used
+
+### Graph
+A graph is a data structure consisting of vertices and edges. Here, computers are represented as vertices and network connections as edges.
+
+### Adjacency Matrix
+A two-dimensional matrix used to represent connections between computers.
+
+### BFS
+Breadth First Search visits graph vertices level by level.
+
+### DFS
+Depth First Search explores a path as far as possible before backtracking.
+
+## 6. Working of the Project
+
+1. The user enters the number of computers.
+2. Network connections are represented using an adjacency matrix.
+3. The program displays the network structure.
+4. BFS is performed to explore connected computers.
+5. DFS is performed to explore the network.
+6. The program displays the connectivity results.
+
+## 7. Applications
+
+- Computer network analysis.
+- Network connectivity checking.
+- Understanding communication paths.
+- Learning graph traversal algorithms.
+
+## 8. Conclusion
+
+The Computer Network Connectivity Analyzer demonstrates how graph data structures and traversal algorithms can be used to analyze computer networks. This project improves understanding of Graphs, Adjacency Matrices, BFS, and DFS using the C programming language.
+
+## 9. Author
+
+**Name:** Tanu Swami  
+**Project ID:** 25EACCA109  
+**Language:** C
